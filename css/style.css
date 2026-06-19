@@ -1,0 +1,38 @@
+/* All Common CSS Start  */
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+/* All Common CSS End */
+.main {
+  width: 1000px;
+  background: #ddd;
+  margin: 0 auto;
+  padding: 150px 0;
+  text-align: center;
+}
+
+.main h1 {
+  display: inline-block;
+  position: relative;
+}
+.main h1::before {
+  position: absolute;
+  height: 2px;
+  width: 50px;
+  background: tomato;
+  content: "";
+  bottom: 0;
+  left: 0;
+}
+.main h1::after {
+  position: absolute;
+  height: 2px;
+  width: 50px;
+  background: tomato;
+  content: "";
+  top: 0;
+  right: 0;
+}
